@@ -42,3 +42,5 @@ Building applications on top of AI models (LLMs): a document Q&A bot, APIs and A
 ### 📫 Contact
 
 📧 [meital5466@gmail.com](mailto:meital5466@gmail.com)
+
+💼 [LinkedIn](https://www.linkedin.com/in/%D7%9E%D7%99%D7%98%D7%9C-%D7%94%D7%93%D7%90%D7%99%D7%94-4ab625459/)

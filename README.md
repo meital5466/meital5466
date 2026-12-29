@@ -1,8 +1,8 @@
 # Hi, I'm Meital 👋
 
-**Digital Operations Consultant → Data & AI Developer**
+**Security Operations Manager → Data & AI**
 
-I build digital systems that fix how organizations actually work: scheduling, automation, financial tracking and dashboards for small businesses and local councils. I also manage a municipal security operations center (חמ"ל), so I see real operational problems every day.
+I manage a municipal security operations center (חמ"ל), and I build digital systems that fix how organizations actually work: scheduling, automation, financial tracking and dashboards. I see real operational problems every day, and I like solving them with technology.
 
 My background combines **criminology and law enforcement**, years of **security operations** work, and building digital systems. Now I'm adding **Python, Data Analysis, Machine Learning and AI** to my toolbox. I'm especially interested in using data and AI for **intelligence, fraud detection and public safety**.
 
@@ -26,7 +26,7 @@ My background combines **criminology and law enforcement**, years of **security 
 ### 🎓 Education
 
 - **Computer Science & AI track**, Success College (2026–present)
-- **B.A. in Social Sciences**, The Open University of Israel
+- **B.A. in Social Sciences**, The Open University of Israel (2026)
 - **Diploma in Criminology & Law Enforcement**, Beit Berl College (2020–2023, GPA 92)
 
 ### 📚 Currently Learning
@@ -42,5 +42,3 @@ Building applications on top of AI models (LLMs): a document Q&A bot, APIs and A
 ### 📫 Contact
 
 📧 [meital5466@gmail.com](mailto:meital5466@gmail.com)
-
-🌐 [MS SYSTEM website](https://meitalsystem.base44.app/)

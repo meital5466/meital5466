@@ -4,7 +4,7 @@
 
 I build digital systems that fix how organizations actually work: scheduling, automation, financial tracking and dashboards for small businesses and local councils. I also manage a municipal security operations center (חמ"ל), so I see real operational problems every day.
 
-Now I'm adding **Python, Data Analysis, Machine Learning and AI** to my toolbox, so I can build smarter systems that don't just store data, but learn from it.
+My background combines **criminology and law enforcement**, years of **security operations** work, and building digital systems. Now I'm adding **Python, Data Analysis, Machine Learning and AI** to my toolbox. I'm especially interested in using data and AI for **intelligence, fraud detection and public safety**.
 
 ---
 
@@ -22,6 +22,12 @@ Now I'm adding **Python, Data Analysis, Machine Learning and AI** to my toolbox,
 **Programming & Data:** Python · Pandas · NumPy · Matplotlib · scikit-learn
 **Concepts:** Data analysis · Machine learning · OOP · Computer networks (TCP/IP, DNS, HTTP)
 **Building systems:** Base44 (no-code) · Process automation · Dashboards · VBA (Word & Outlook)
+
+### 🎓 Education
+
+- **Computer Science & AI track**, Success College (2026–present)
+- **B.A. in Social Sciences**, The Open University of Israel
+- **Diploma in Criminology & Law Enforcement**, Beit Berl College (2020–2023, GPA 92)
 
 ### 📚 Currently Learning
 
